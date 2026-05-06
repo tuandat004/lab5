@@ -1,0 +1,60 @@
+# ========================
+# ASP.NET Core / .NET
+# ========================
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+.vs/
+*.db
+*.db-shm
+*.db-wal
+TodoApi/todo.db
+
+# ========================
+# Flutter / Dart
+# ========================
+todo_app/build/
+todo_app/.dart_tool/
+todo_app/.flutter-plugins
+todo_app/.flutter-plugins-dependencies
+todo_app/.pub-cache/
+todo_app/.pub/
+todo_app/pubspec.lock
+
+# Android
+todo_app/android/.gradle/
+todo_app/android/local.properties
+todo_app/android/key.properties
+todo_app/android/app/google-services.json
+todo_app/android/.idea/
+
+# iOS
+todo_app/ios/.symlinks/
+todo_app/ios/Pods/
+todo_app/ios/Runner.xcworkspace/
+todo_app/ios/Flutter/Flutter.framework
+todo_app/ios/Flutter/Flutter.podspec
+
+# macOS
+todo_app/macos/Flutter/GeneratedPluginRegistrant.swift
+todo_app/macos/Pods/
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# ========================
+# Misc
+# ========================
+*.log
